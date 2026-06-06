@@ -47,3 +47,10 @@ git add .
 git commit -m "Resolver ejercicios dia 1"
 git push
 ```
+
+## Seguridad
+
+- `.env`, entornos virtuales y cache de pruebas estan ignorados por Git.
+- No uses datos personales reales, contrasenas ni tokens en ejercicios.
+- GitHub Actions compila los archivos Python en cada push y pull request.
+- Dependabot revisa las acciones de GitHub cada semana.
